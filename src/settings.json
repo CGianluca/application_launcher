@@ -1,0 +1,12 @@
+{
+    "name" : "application_launcher",
+    "icon_size" : 120,
+    "favourites" : [
+        "Opera",
+        "Thunderbird Mail",
+        "Visual Studio Code",
+        "Files",
+        "Proton VPN",
+        "Spotify"
+    ]
+}

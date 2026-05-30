@@ -1,0 +1,53 @@
+window {
+    background-color: rgba(0, 0, 0, 0.8);
+    /* opacity: 0.8; */
+    border-radius: 12px;
+}
+
+.app-button {
+    background: transparent;
+    border: none;
+    border-radius: 12px;
+    padding: 6px;
+}
+
+.app-button:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+    border: solid;
+}
+
+.app-button:active {
+    background-color: rgba(203, 166, 247, 0.20);
+}
+
+.app-label {
+    color: #cdd6f4;
+    font-size: 11px;
+    margin-top: 2px;
+}
+
+stackswitcher {
+    margin: 8px;
+}
+
+stackswitcher button {
+    background: transparent;
+    border: none;
+    border-radius: 12px;
+    padding: 8px 14px;
+    /* color: #cdd6f4; */
+    /* color: #ffffff; */
+    color: #a0b2be;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+stackswitcher button:hover {
+    background-color: rgba(255,255,255,0.08);
+}
+
+stackswitcher button:checked {
+    background-color: #ff7b00;
+    /* color: #1e1e2e; */
+    color: #000000;
+}
