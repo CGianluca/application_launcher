@@ -1,9 +1,9 @@
 mod app;
-
 use std::fs::read_to_string;
-
 use gtk::{glib};
 use serde::Deserialize;
+use std::path::PathBuf;
+use clap::{Parser, Subcommand};
 
 #[derive(Deserialize, Clone)]
 pub struct Settings {
@@ -12,7 +12,18 @@ pub struct Settings {
     pub favourites: Vec<String>
 }
 
+#[derive(Parser)]
+#[command(version, about = "GUI to run application in niri environment.", long_about = None)]
+struct Cli {
+    /// Open the application as full screen.
+    #[arg(short, long)]
+    full_screen: bool,
+
+}
+
 fn main() -> glib::ExitCode {
+    
+    let cli = Cli::parse();
   
     let json_settings = match read_to_string("src/settings.json"){
         Ok(file ) => file,
@@ -31,3 +42,5 @@ fn main() -> glib::ExitCode {
     app.run()
     
 }
+
+
